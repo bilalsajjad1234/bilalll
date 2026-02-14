@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>QurbaniSecure – Sharia Compliant Digital Qurbani Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-individual" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="15" r="7" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M9 40c0-8.3 6.3-14 15-14s15 5.7 15 14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M18 33l2.5 4 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-slaughter" viewBox="0 0 48 48" fill="none">
+    <path d="M10 40L33 8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M33 8c4-2.5 9 .5 9 4.5 0 5-5.5 8.5-10.5 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M10 40h5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="34" cy="35" r="8" stroke="currentColor" stroke-width="2"/>
+    <path d="M30 35l3.5 3.5 5.5-5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-charity" viewBox="0 0 48 48" fill="none">
+    <path d="M7 28c0-3 2.2-5 5-5h9l3 3h8c2 0 3.2 1.3 3.2 3S34 32 32 32H21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M7 28v9l6 2h15l11-6V31" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27 13c0-3 4-4.5 6-2 2-2.5 6-.5 6 2 0 4.5-6 8.5-6 8.5S27 17.5 27 13z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-register" viewBox="0 0 48 48" fill="none">
+    <circle cx="19" cy="15" r="7" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M6 40c0-8.3 5.8-14 13-14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M35 28v14M28 35h14" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-match" viewBox="0 0 48 48" fill="none">
+    <circle cx="8" cy="24" r="5" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="40" cy="10" r="5" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="40" cy="38" r="5" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M13 24h10M23 24l-4-4M23 24l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M27 21l8-8M27 27l8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-dashboard" viewBox="0 0 48 48" fill="none">
+    <rect x="5" y="7" width="38" height="27" rx="3" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M5 38h38M24 38v5M17 43h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M13 26l7-9 6 5 8-10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="13" cy="26" r="2" fill="currentColor"/>
+    <circle cx="20" cy="17" r="2" fill="currentColor"/>
+    <circle cx="26" cy="22" r="2" fill="currentColor"/>
+    <circle cx="34" cy="12" r="2" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48" fill="none">
+    <path d="M24 5L8 11v11c0 11 7.2 18.5 16 21 8.8-2.5 16-10 16-21V11L24 5z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M16 25l5.5 5.5L32 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-scales" viewBox="0 0 48 48" fill="none">
+    <path d="M24 8v32M12 40h24" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M24 10l-12 5-4 9c0 3 3.6 5.5 7 5.5s7-2.5 7-5.5l-4-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M24 10l12 5 4 9c0 3-3.6 5.5-7 5.5s-7-2.5-7-5.5l4-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-doc" viewBox="0 0 48 48" fill="none">
+    <path d="M12 5h17l11 11v27H12V5z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M29 5v11h11" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M18 28l5 5 9-9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-finance" viewBox="0 0 48 48" fill="none">
+    <circle cx="20" cy="21" r="11" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M20 15v1.5M20 25.5V27" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M15.5 18.5c0-1.7 2-3 4.5-3s4.5 1.3 4.5 3-2 2.2-4.5 2.5-4.5 1.3-4.5 3 2 3 4.5 3 4.5-1.3 4.5-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <path d="M30 30c0 6.6-4.5 12-10 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 2"/>
+    <path d="M34 26l5 4-5 4M39 30H30" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-halal" viewBox="0 0 48 48" fill="none">
+    <path d="M24 4l4.5 9 9.5 1.5-7 6.8 1.7 9.7L24 26.5l-8.7 4.5 1.7-9.7L10 14.5 19.5 13z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M14 32L8 44h32l-6-12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20 39.5h8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-map" viewBox="0 0 48 48" fill="none">
+    <path d="M24 5C17 5 11 11 11 18c0 11 13 25 13 25s13-14 13-25c0-7-6-13-13-13z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="24" cy="18" r="4.5" stroke="currentColor" stroke-width="2.2"/>
+  </symbol>
+  <symbol id="i-lock" viewBox="0 0 48 48" fill="none">
+    <rect x="10" y="22" width="28" height="21" rx="3" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M16 22v-6a8 8 0 0 1 16 0v6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="24" cy="33" r="3.2" stroke="currentColor" stroke-width="2"/>
+    <path d="M24 36v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-globe" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M6 24h36M24 6c-6 6-9 12-9 18s3 12 9 18M24 6c6 6 9 12 9 18s-3 12-9 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-check" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M15 25l6 6 12-12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-bell" viewBox="0 0 48 48" fill="none">
+    <path d="M24 6a14 14 0 0 1 14 14v8l4 5H6l4-5v-8A14 14 0 0 1 24 6z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M20 39a4 4 0 0 0 8 0" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M24 6V4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-clock" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="26" r="16" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M24 18v8l5 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M17 8h14M24 8v4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-iot" viewBox="0 0 48 48" fill="none">
+    <rect x="14" y="22" width="20" height="16" rx="3" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="24" cy="30" r="2.5" stroke="currentColor" stroke-width="2"/>
+    <path d="M10 16c3.7-3.8 8.6-6 14-6s10.3 2.2 14 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M15 21c2.4-2.5 5.6-4 9-4s6.6 1.5 9 4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-fingerprint" viewBox="0 0 48 48" fill="none">
+    <path d="M16 14c2.2-2 5-3.2 8-3.2s5.8 1.2 8 3.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M11 20c3.2-5.5 8-9 13-9s9.8 3.5 13 9" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M20 22c1-2 2.3-3.2 4-3.2s3 1.2 4 3.2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M24 22v4c0 3-1.5 6-4 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M28 24c.5 1.5.7 3 .7 4.5 0 2.8-.8 5.4-2.2 7.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M16 28c0 5 3.5 9 8 10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-contract" viewBox="0 0 48 48" fill="none">
+    <rect x="8" y="6" width="24" height="30" rx="3" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M14 15h12M14 21h12M14 27h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="36" cy="36" r="8" stroke="currentColor" stroke-width="2"/>
+    <path d="M32 36l3 3 5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-crescent" viewBox="0 0 48 48" fill="none">
+    <path d="M32 11a16 16 0 1 1-16 16 11 11 0 0 0 16-16z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M36.5 9l1.5 3.2 3.2.5-2.4 2.3.6 3.2-2.9-1.6-2.9 1.6.6-3.2-2.4-2.3 3.2-.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-target" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="24" cy="24" r="11" stroke="currentColor" stroke-width="2"/>
+    <circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"/>
+    <path d="M24 6V4M24 44v-2M6 24H4M44 24h-2" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-audit" viewBox="0 0 48 48" fill="none">
+    <path d="M8 12h32M8 20h32M8 28h20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="36" cy="36" r="8" stroke="currentColor" stroke-width="2"/>
+    <path d="M32 36l3 3 5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-plus" viewBox="0 0 48 48" fill="none">
+    <circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M24 16v16M16 24h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none">
+    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#B8860B;
+  --gold-light:#C9922A;
+  --gold-soft:#E8C97A;
+  --gold-pale:#FDF6E3;
+  --gold-border:#E0C87A;
+  --teal:#0E7A6E;
+  --teal-light:#1AA090;
+  --teal-pale:#E8F8F5;
+  --teal-border:#8ECFC7;
+  --white:#FFFFFF;
+  --off-white:#F9F6EE;
+  --paper:#FEFCF5;
+  --warm-gray:#7A6A50;
+  --text-dark:#1A1208;
+  --text-mid:#4A3C24;
+  --text-light:#7A6A4A;
+  --border-light:rgba(180,140,60,.18);
+  --shadow-gold:rgba(184,134,11,.14);
+  --shadow-teal:rgba(14,122,110,.12);
+}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--text-dark);overflow-x:hidden}
+
+/* Noise texture overlay */
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.022;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:200px}
+
+.fade-up{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1)}
+.fade-up.visible{opacity:1;transform:translateY(0)}
+.fade-in{opacity:0;transition:opacity .85s ease}
+.fade-in.visible{opacity:1}
+.scale-in{opacity:0;transform:scale(.94);transition:opacity .65s ease,transform .65s ease}
+.scale-in.visible{opacity:1;transform:scale(1)}
+
+/* NAV */
+#navbar{
+  position:fixed;top:0;left:0;right:0;z-index:999;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 60px;
+  background:rgba(255,252,245,.96);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(184,134,11,.15);
+  box-shadow:0 2px 24px rgba(184,134,11,.07);
+  transition:box-shadow .3s
+}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;text-decoration:none;
+  font-family:'Playfair Display',serif;font-size:1.42rem;font-weight:800;
+  color:var(--teal)
+}
+.nav-logo svg{color:var(--gold)}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{color:var(--text-mid);text-decoration:none;font-size:.84rem;font-weight:500;transition:color .3s}
+.nav-links a:hover{color:var(--teal)}
+.nav-cta{
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  color:var(--white)!important;padding:10px 22px;border-radius:8px;
+  font-weight:700!important;box-shadow:0 4px 18px var(--shadow-teal);
+  transition:transform .2s,box-shadow .2s!important
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 28px var(--shadow-teal)!important}
+
+/* HERO */
+#hero{
+  position:relative;min-height:100vh;display:flex;align-items:center;
+  justify-content:center;text-align:center;overflow:hidden;padding:130px 20px 80px;
+  background:linear-gradient(165deg,#FFFDF5 0%,#F0FAF8 45%,#FEFAE8 100%)
+}
+.hero-geo{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.hero-geo::before{
+  content:'';position:absolute;top:-180px;left:-160px;
+  width:620px;height:620px;border-radius:50%;
+  background:radial-gradient(circle,rgba(14,122,110,.09) 0%,transparent 70%)
+}
+.hero-geo::after{
+  content:'';position:absolute;bottom:-120px;right:-100px;
+  width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,146,42,.1) 0%,transparent 70%)
+}
+.hero-rings{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;opacity:.04}
+.hero-rings svg{color:var(--teal)}
+.hero-content{position:relative;z-index:2;max-width:920px}
+
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(14,122,110,.08);
+  border:1px solid rgba(14,122,110,.22);
+  color:var(--teal);
+  font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  padding:8px 20px;border-radius:50px;margin-bottom:28px
+}
+.bdot{width:6px;height:6px;background:var(--teal-light);border-radius:50%;animation:pdot 2s infinite}
+@keyframes pdot{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(1.6)}}
+
+.hero-title{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(2.2rem,5vw,4rem);font-weight:800;line-height:1.13;
+  color:var(--text-dark);margin-bottom:24px
+}
+.hero-title em{
+  font-style:normal;
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent
+}
+.hero-sub{
+  font-size:clamp(.95rem,1.8vw,1.13rem);color:var(--text-light);
+  line-height:1.75;max-width:680px;margin:0 auto 44px;font-weight:400
+}
+
+.hero-cards{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:46px}
+.hcard{
+  background:var(--white);
+  border:1px solid var(--border-light);
+  border-radius:16px;padding:22px;text-align:left;max-width:230px;
+  box-shadow:0 6px 28px rgba(184,134,11,.08),0 1px 4px rgba(14,122,110,.05);
+  transition:border-color .35s,box-shadow .35s,transform .3s
+}
+.hcard:hover{border-color:var(--teal-border);box-shadow:0 14px 44px var(--shadow-teal);transform:translateY(-5px)}
+.hcard-ico{
+  width:44px;height:44px;border-radius:11px;
+  background:linear-gradient(135deg,rgba(14,122,110,.1),rgba(14,122,110,.03));
+  border:1px solid rgba(14,122,110,.15);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:13px;color:var(--teal)
+}
+.hcard-ttl{font-size:.7rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.09em;margin-bottom:6px}
+.hcard-dsc{font-size:.8rem;color:var(--text-light);line-height:1.55}
+
+.hero-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.btn-p{
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  color:var(--white);border:none;padding:15px 34px;border-radius:9px;
+  font-size:.92rem;font-weight:700;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  box-shadow:0 6px 24px var(--shadow-teal);
+  transition:transform .25s,box-shadow .25s
+}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(14,122,110,.32)}
+.btn-s{
+  background:var(--white);color:var(--teal);
+  border:1.5px solid rgba(14,122,110,.3);padding:14px 26px;border-radius:9px;
+  font-size:.88rem;font-weight:600;cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;gap:8px;
+  box-shadow:0 2px 12px rgba(14,122,110,.06);
+  transition:border-color .3s,box-shadow .3s
+}
+.btn-s:hover{border-color:var(--teal);box-shadow:0 6px 22px var(--shadow-teal)}
+
+.hero-ancs{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+.hero-ancs a{
+  color:var(--text-light);text-decoration:none;font-size:.8rem;font-weight:500;
+  display:inline-flex;align-items:center;gap:5px;
+  border-bottom:1px dashed rgba(14,122,110,.3);padding-bottom:2px;
+  transition:color .3s,border-color .3s
+}
+.hero-ancs a:hover{color:var(--teal);border-color:var(--teal)}
+
+/* STATS */
+.stats-bar{
+  background:var(--white);
+  border-top:1px solid rgba(184,134,11,.12);
+  border-bottom:1px solid rgba(14,122,110,.1);
+  padding:34px 60px;display:flex;justify-content:center;gap:70px;flex-wrap:wrap;
+  box-shadow:0 4px 32px rgba(14,122,110,.06)
+}
+.si{text-align:center}
+.si-ico{
+  width:36px;height:36px;border-radius:9px;
+  background:linear-gradient(135deg,rgba(14,122,110,.1),rgba(14,122,110,.03));
+  border:1px solid rgba(14,122,110,.15);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 8px;color:var(--teal)
+}
+.si-num{
+  font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1
+}
+.si-lbl{font-size:.7rem;color:var(--text-light);margin-top:4px;letter-spacing:.04em}
+
+/* SECTION */
+section{padding:100px 60px}
+.sl{font-size:.68rem;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.18em;margin-bottom:14px;display:flex;align-items:center;gap:7px}
+.st{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.2vw,2.7rem);font-weight:700;line-height:1.22;margin-bottom:18px;color:var(--text-dark)}
+.st em{font-style:normal;background:linear-gradient(135deg,var(--teal-light),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.ss{font-size:.98rem;color:var(--text-light);line-height:1.78;max-width:580px}
+.sdiv{width:52px;height:3px;background:linear-gradient(90deg,var(--teal),transparent);margin:18px 0;border-radius:2px}
+.ctr{max-width:1200px;margin:0 auto}
+.ctrc{max-width:1200px;margin:0 auto;text-align:center}
+
+/* HOW IT WORKS */
+#how{
+  background:var(--teal-pale);
+  border-top:1px solid rgba(14,122,110,.1);
+  border-bottom:1px solid rgba(14,122,110,.1)
+}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:54px}
+.step-card{
+  background:var(--white);
+  border:1px solid rgba(14,122,110,.14);
+  border-radius:20px;padding:38px 28px;text-align:center;
+  position:relative;overflow:hidden;
+  box-shadow:0 4px 24px var(--shadow-teal);
+  transition:border-color .4s,transform .3s,box-shadow .3s
+}
+.step-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,transparent,var(--teal-light),transparent);
+  opacity:0;transition:opacity .4s
+}
+.step-card:hover{border-color:rgba(14,122,110,.35);transform:translateY(-7px);box-shadow:0 18px 52px var(--shadow-teal)}
+.step-card:hover::before{opacity:1}
+.step-num{
+  font-family:'Playfair Display',serif;font-size:3rem;font-weight:800;
+  line-height:1;margin-bottom:18px;
+  color:rgba(14,122,110,.12)
+}
+.step-iw{
+  width:64px;height:64px;border-radius:16px;
+  background:linear-gradient(135deg,rgba(14,122,110,.1),rgba(14,122,110,.03));
+  border:1px solid rgba(14,122,110,.18);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 18px;color:var(--teal);
+  transition:background .3s
+}
+.step-card:hover .step-iw{background:linear-gradient(135deg,rgba(14,122,110,.18),rgba(14,122,110,.07))}
+.step-card h3{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--text-dark);margin-bottom:10px}
+.step-card p{font-size:.86rem;color:var(--text-light);line-height:1.65}
+.steps-note{
+  margin-top:36px;text-align:center;font-size:.86rem;color:var(--warm-gray);
+  border-top:1px solid rgba(14,122,110,.1);padding-top:24px;font-style:italic
+}
+
+/* FEATURES */
+#features{background:var(--paper)}
+.feat-row{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:50px}
+.feat-card{
+  background:var(--white);border:1px solid rgba(184,134,11,.15);
+  border-radius:16px;padding:26px 20px;text-align:center;width:178px;
+  box-shadow:0 3px 16px rgba(184,134,11,.06);
+  transition:border-color .35s,box-shadow .35s,transform .3s
+}
+.feat-card:hover{border-color:var(--gold-border);box-shadow:0 10px 36px var(--shadow-gold);transform:translateY(-6px)}
+.feat-iw{
+  width:52px;height:52px;border-radius:13px;
+  background:linear-gradient(135deg,rgba(184,134,11,.1),rgba(184,134,11,.03));
+  border:1px solid rgba(184,134,11,.18);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 13px;color:var(--gold-light);
+  transition:background .3s
+}
+.feat-card:hover .feat-iw{background:linear-gradient(135deg,rgba(184,134,11,.18),rgba(184,134,11,.07))}
+.feat-card h4{font-size:.8rem;font-weight:700;color:var(--text-dark);margin-bottom:6px;line-height:1.3}
+.feat-card p{font-size:.7rem;color:var(--text-light);line-height:1.5}
+
+/* AUDIENCE */
+.agrid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;max-width:1200px;margin:0 auto}
+.agrid.rev{direction:rtl}
+.agrid.rev>*{direction:ltr}
+.blist{list-style:none;margin:22px 0 30px;display:flex;flex-direction:column;gap:13px}
+.blist li{display:flex;gap:12px;align-items:flex-start;font-size:.875rem;color:var(--text-mid);line-height:1.6}
+.bli{
+  width:28px;height:28px;border-radius:7px;flex-shrink:0;
+  background:rgba(14,122,110,.08);border:1px solid rgba(14,122,110,.15);
+  display:flex;align-items:center;justify-content:center;color:var(--teal)
+}
+
+/* VISUAL PANELS */
+.vp{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(14,122,110,.15);
+  background:var(--off-white);
+  box-shadow:0 20px 70px rgba(14,122,110,.1),0 4px 16px rgba(184,134,11,.06)
+}
+.vp::before{content:'';position:absolute;inset:0;background:linear-gradient(145deg,rgba(14,122,110,.04),rgba(184,134,11,.04));pointer-events:none}
+.vi{padding:34px 30px;position:relative;z-index:1}
+.vchips{display:flex;gap:10px;padding:0 20px 22px;position:relative;z-index:1;flex-wrap:wrap}
+.vc{
+  background:var(--white);border:1px solid rgba(14,122,110,.18);
+  border-radius:11px;padding:10px 14px;flex:1;text-align:center;min-width:80px;
+  box-shadow:0 2px 10px var(--shadow-teal)
+}
+.vc-v{
+  font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:700;
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent
+}
+.vc-l{font-size:.6rem;color:var(--text-light);margin-top:2px;letter-spacing:.04em}
+
+/* COMPLIANCE */
+#compliance{
+  background:linear-gradient(160deg,var(--off-white) 0%,var(--teal-pale) 50%,var(--gold-pale) 100%);
+  border-top:1px solid rgba(14,122,110,.1);
+  border-bottom:1px solid rgba(184,134,11,.1)
+}
+.comp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:52px}
+.cc{
+  background:var(--white);border:1px solid rgba(14,122,110,.12);
+  border-radius:16px;padding:28px;
+  box-shadow:0 4px 20px var(--shadow-teal);
+  transition:border-color .3s,box-shadow .3s;
+  display:flex;gap:18px;align-items:flex-start
+}
+.cc:hover{border-color:rgba(14,122,110,.3);box-shadow:0 10px 40px var(--shadow-teal)}
+.cc-ico{
+  width:48px;height:48px;border-radius:12px;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(14,122,110,.1),rgba(14,122,110,.03));
+  border:1px solid rgba(14,122,110,.16);
+  display:flex;align-items:center;justify-content:center;color:var(--teal)
+}
+.cc h3{font-family:'Playfair Display',serif;font-size:1rem;color:var(--text-dark);margin-bottom:8px}
+.cc p{font-size:.845rem;color:var(--text-light);line-height:1.68}
+
+/* FAQ */
+#faq{background:var(--paper)}
+.faq-list{max-width:740px;margin:44px auto 0;display:flex;flex-direction:column;gap:6px}
+.fi{
+  border:1px solid rgba(14,122,110,.12);border-radius:12px;overflow:hidden;
+  background:var(--white);box-shadow:0 2px 10px var(--shadow-teal);
+  transition:border-color .3s
+}
+.fi.open{border-color:rgba(14,122,110,.3)}
+.fq{
+  width:100%;background:none;border:none;text-align:left;
+  padding:19px 22px;display:flex;align-items:center;justify-content:space-between;
+  cursor:pointer;color:var(--text-dark);font-family:'DM Sans',sans-serif;
+  font-size:.9rem;font-weight:600;gap:14px;transition:background .3s
+}
+.fq:hover{background:rgba(14,122,110,.03)}
+.fq-txt{display:flex;align-items:center;gap:10px}
+.fq-ico{color:var(--teal);flex-shrink:0}
+.farr{
+  width:28px;height:28px;border-radius:7px;border:1px solid rgba(14,122,110,.18);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--teal);flex-shrink:0;transition:transform .35s,background .3s
+}
+.fi.open .farr{transform:rotate(45deg);background:rgba(14,122,110,.1)}
+.fa{
+  max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;
+  font-size:.86rem;color:var(--text-light);line-height:1.72;
+  padding:0 22px;background:rgba(14,122,110,.02)
+}
+.fi.open .fa{max-height:200px;padding:14px 22px 22px}
+
+/* FORM */
+#early-access{
+  background:linear-gradient(160deg,var(--teal-pale) 0%,var(--paper) 50%,var(--gold-pale) 100%);
+  position:relative;overflow:hidden
+}
+#early-access::before{
+  content:'';position:absolute;top:-200px;left:50%;transform:translateX(-50%);
+  width:650px;height:650px;
+  background:radial-gradient(circle,rgba(14,122,110,.07) 0%,transparent 70%);
+  pointer-events:none
+}
+.fw{
+  max-width:660px;margin:46px auto 0;
+  background:var(--white);border:1px solid rgba(14,122,110,.16);
+  border-radius:22px;padding:48px;
+  box-shadow:0 20px 70px var(--shadow-teal),0 4px 16px rgba(184,134,11,.07);
+  position:relative;overflow:hidden
+}
+.fw::before{
+  content:'';position:absolute;top:0;left:10%;right:10%;height:2px;
+  background:linear-gradient(90deg,transparent,var(--teal-light),transparent)
+}
+.fr{margin-bottom:18px}
+.fr label{
+  display:flex;align-items:center;gap:6px;font-size:.7rem;font-weight:700;
+  color:var(--teal);text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px
+}
+.fr input,.fr select,.fr textarea{
+  width:100%;background:var(--off-white);
+  border:1px solid rgba(14,122,110,.18);
+  border-radius:9px;padding:13px 16px;
+  color:var(--text-dark);font-family:'DM Sans',sans-serif;font-size:.88rem;
+  outline:none;transition:border-color .3s,background .3s
+}
+.fr input:focus,.fr select:focus,.fr textarea:focus{
+  border-color:var(--teal);background:rgba(14,122,110,.04)
+}
+.fr select option{background:var(--white);color:var(--text-dark)}
+.fr textarea{resize:vertical;min-height:88px}
+.fr2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cond{display:none}
+.cond.show{display:block}
+.fsub{
+  width:100%;
+  background:linear-gradient(135deg,var(--teal-light),var(--teal));
+  color:var(--white);border:none;padding:17px;border-radius:11px;
+  font-size:.98rem;font-weight:700;cursor:pointer;margin-top:8px;
+  font-family:'DM Sans',sans-serif;
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  box-shadow:0 8px 28px var(--shadow-teal);
+  transition:transform .25s,box-shadow .25s;letter-spacing:.02em
+}
+.fsub:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(14,122,110,.3)}
+.fnote{
+  display:flex;align-items:flex-start;gap:6px;justify-content:center;
+  font-size:.72rem;color:var(--text-light);margin-top:14px;line-height:1.5
+}
+.succ{display:none;text-align:center;padding:40px 20px}
+.succ.show{display:block}
+.succ-ico{
+  width:72px;height:72px;border-radius:50%;
+  background:linear-gradient(135deg,rgba(14,122,110,.12),rgba(14,122,110,.04));
+  border:1px solid rgba(14,122,110,.25);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 20px;color:var(--teal)
+}
+.succ h3{font-family:'Playfair Display',serif;font-size:1.7rem;color:var(--teal);margin-bottom:10px}
+.succ p{color:var(--text-light);font-size:.9rem}
+
+/* FOOTER */
+footer{
+  background:var(--white);
+  border-top:1px solid rgba(14,122,110,.12);
+  padding:44px 60px;text-align:center
+}
+.flogo{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:'Playfair Display',serif;font-size:1.65rem;font-weight:800;
+  color:var(--teal);margin-bottom:10px
+}
+.flogo svg{color:var(--gold)}
+.flinks{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.flinks a{color:var(--text-light);text-decoration:none;font-size:.78rem;transition:color .3s}
+.flinks a:hover{color:var(--teal)}
+
+/* Gold accent divider */
+.gold-divider{
+  width:100%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(184,134,11,.3),transparent);
+  margin:0
+}
+
+/* Individual section specific backgrounds */
+#individual{background:var(--paper)}
+#slaughterhouse{background:var(--white)}
+#charity{background:var(--teal-pale)}
+
+@media(max-width:1024px){
+  #navbar{padding:14px 22px}.nav-links{display:none}
+  section{padding:70px 22px}
+  .steps-grid{grid-template-columns:1fr;max-width:400px;margin:36px auto 0}
+  .agrid{grid-template-columns:1fr;gap:34px}.agrid.rev{direction:ltr}
+  .comp-grid{grid-template-columns:1fr}
+  .stats-bar{padding:26px 22px;gap:34px}
+  .fw{padding:30px 20px}.fr2{grid-template-columns:1fr}
+  .feat-card{width:150px}
+  footer{padding:34px 22px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <svg width="22" height="22"><use href="#i-crescent"/></svg>
+    QurbaniSecure
+  </a>
+  <ul class="nav-links">
+    <li><a href="#individual">Individuals</a></li>
+    <li><a href="#slaughterhouse">Slaughterhouses</a></li>
+    <li><a href="#charity">Charities</a></li>
+    <li><a href="#compliance">Compliance</a></li>
+    <li><a href="#faq">FAQs</a></li>
+    <li><a href="#early-access" class="nav-cta">Join Early Access</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-geo"></div>
+  <div class="hero-rings">
+    <svg viewBox="0 0 48 48" width="600" height="600"><use href="#i-crescent"/></svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-badge fade-in"><span class="bdot"></span>Launching Before Qurbani Season</div>
+    <h1 class="hero-title fade-up">
+      Sharia&nbsp;Compliant Digital Qurbani,<br/>
+      <em>Fully Tracked &amp; Verified</em>
+    </h1>
+    <p class="hero-sub fade-up">A first-of-its-kind Islamic fintech &amp; regtech platform connecting Muslims, certified slaughterhouses, and trusted charities for transparent, fully documented qurbani.</p>
+
+    <div class="hero-cards fade-up">
+      <div class="hcard">
+        <div class="hcard-ico"><svg width="22" height="22"><use href="#i-individual"/></svg></div>
+        <div class="hcard-ttl">For Muslims</div>
+        <div class="hcard-dsc">Plan and fund your qurbani with confidence and full traceability.</div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-ico"><svg width="22" height="22"><use href="#i-slaughter"/></svg></div>
+        <div class="hcard-ttl">For Slaughterhouses</div>
+        <div class="hcard-dsc">Access more customers and simplify your compliance process.</div>
+      </div>
+      <div class="hcard">
+        <div class="hcard-ico"><svg width="22" height="22"><use href="#i-charity"/></svg></div>
+        <div class="hcard-ttl">For Charities</div>
+        <div class="hcard-dsc">Receive and distribute qurbani meat with full audit trails.</div>
+      </div>
+    </div>
+
+    <div class="hero-btns fade-up">
+      <a href="#early-access" class="btn-p">
+        <svg width="17" height="17"><use href="#i-plus"/></svg>
+        Join the Early Access List
+      </a>
+      <a href="#how" class="btn-s">
+        <svg width="17" height="17"><use href="#i-dashboard"/></svg>
+        See How It Works
+      </a>
+    </div>
+    <div class="hero-ancs fade-in">
+      <a href="#individual"><svg width="13" height="13"><use href="#i-arrow"/></svg>I am an Individual</a>
+      <a href="#slaughterhouse"><svg width="13" height="13"><use href="#i-arrow"/></svg>I am a Slaughterhouse</a>
+      <a href="#charity"><svg width="13" height="13"><use href="#i-arrow"/></svg>I am a Charity</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="si fade-up"><div class="si-ico"><svg width="18" height="18"><use href="#i-globe"/></svg></div><div class="si-num">1B+</div><div class="si-lbl">Muslims Worldwide</div></div>
+  <div class="si fade-up"><div class="si-ico"><svg width="18" height="18"><use href="#i-target"/></svg></div><div class="si-num">100M+</div><div class="si-lbl">Animals Sacrificed Annually</div></div>
+  <div class="si fade-up"><div class="si-ico"><svg width="18" height="18"><use href="#i-finance"/></svg></div><div class="si-num">$3B+</div><div class="si-lbl">Global Qurbani Market</div></div>
+  <div class="si fade-up"><div class="si-ico"><svg width="18" height="18"><use href="#i-shield"/></svg></div><div class="si-num">0</div><div class="si-lbl">Verified Platforms Like This</div></div>
+</div>
+
+<div class="gold-divider"></div>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="ctrc">
+    <div class="sl fade-up"><svg width="14" height="14"><use href="#i-dashboard"/></svg>The Process</div>
+    <h2 class="st fade-up">How the Platform <em>Works</em></h2>
+    <p class="ss fade-up" style="margin:0 auto">Three simple steps — whether you're an individual, slaughterhouse, or charity.</p>
+    <div class="steps-grid">
+      <div class="step-card scale-in">
+        <div class="step-num">01</div>
+        <div class="step-iw"><svg width="28" height="28"><use href="#i-register"/></svg></div>
+        <h3>Register Your Profile</h3>
+        <p>Sign up as an individual Muslim, certified slaughterhouse, or registered charity. Your profile is verified before activation.</p>
+      </div>
+      <div class="step-card scale-in">
+        <div class="step-num">02</div>
+        <div class="step-iw"><svg width="28" height="28"><use href="#i-match"/></svg></div>
+        <h3>Get Matched</h3>
+        <p>Get matched for qurbani based on your location, capacity, and preferences — ensuring Sharia compliance at every step.</p>
+      </div>
+      <div class="step-card scale-in">
+        <div class="step-num">03</div>
+        <div class="step-iw"><svg width="28" height="28"><use href="#i-dashboard"/></svg></div>
+        <h3>Track &amp; Receive Reports</h3>
+        <p>Receive real-time updates, documentation, and reports for every sacrifice — from payment to slaughter to distribution.</p>
+      </div>
+    </div>
+    <p class="steps-note fade-in">"From payment to slaughter to distribution, every step is recorded, time-stamped, and available in your personal dashboard."</p>
+  </div>
+</section>
+
+<!-- TECH FEATURES -->
+<section id="features">
+  <div class="ctrc">
+    <div class="sl fade-up"><svg width="14" height="14"><use href="#i-iot"/></svg>Platform Technology</div>
+    <h2 class="st fade-up">Built with <em>Modern Technology</em></h2>
+    <p class="ss fade-up" style="margin:0 auto">Cutting-edge tools designed for trust, transparency, and Sharia compliance.</p>
+    <div class="feat-row">
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-iot"/></svg></div>
+        <h4>IoT Wearable Monitoring</h4>
+        <p>Real-time animal health tracking before slaughter</p>
+      </div>
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-fingerprint"/></svg></div>
+        <h4>Biometric Fingerprint Scan</h4>
+        <p>Identity-verified processing at every stage</p>
+      </div>
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-contract"/></svg></div>
+        <h4>Smart Contract Shield</h4>
+        <p>Automated, tamper-proof on-chain execution</p>
+      </div>
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-halal"/></svg></div>
+        <h4>Halal Certification</h4>
+        <p>Scholar-verified compliance for every batch</p>
+      </div>
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-map"/></svg></div>
+        <h4>Charity Distribution Map</h4>
+        <p>Live tracking of meat reaching beneficiaries</p>
+      </div>
+      <div class="feat-card scale-in">
+        <div class="feat-iw"><svg width="26" height="26"><use href="#i-bell"/></svg></div>
+        <h4>Real-Time Notifications</h4>
+        <p>Instant updates at every milestone</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR INDIVIDUALS -->
+<section id="individual">
+  <div class="agrid">
+    <div class="fade-up">
+      <div class="sl"><svg width="14" height="14"><use href="#i-individual"/></svg>Individual Muslims</div>
+      <h2 class="st">Plan Your Qurbani With <em>Certainty &amp; Ease</em></h2>
+      <div class="sdiv"></div>
+      <p class="ss">As an individual Muslim, you want your qurbani to be valid, timely, and beneficial to those in need. Select trusted slaughterhouses and charities, track your sacrifice, and receive confirmation once completed.</p>
+      <ul class="blist">
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-halal"/></svg></div>Choose from verified halal slaughterhouses in different countries.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-lock"/></svg></div>Schedule and pay for your qurbani securely in just a few clicks.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-doc"/></svg></div>Receive proof of slaughter, timing, and full distribution details.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-charity"/></svg></div>Option to direct meat or its value to approved charitable partners.</li>
+      </ul>
+      <a href="#early-access" class="btn-p"><svg width="16" height="16"><use href="#i-plus"/></svg>Join as an Individual</a>
+    </div>
+    <div class="fade-in">
+      <div class="vp">
+        <div class="vi">
+          <div style="max-width:220px;margin:0 auto">
+            <div style="background:var(--white);border:1px solid rgba(14,122,110,.2);border-radius:20px;padding:22px 18px;box-shadow:0 12px 48px var(--shadow-teal)">
+              <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px">
+                <div style="width:8px;height:8px;border-radius:50%;background:var(--teal-light)"></div>
+                <span style="font-size:.6rem;color:var(--text-light);font-weight:600;letter-spacing:.1em">MY QURBANI DASHBOARD</span>
+              </div>
+              <div style="background:rgba(14,122,110,.07);border:1px solid rgba(14,122,110,.18);border-radius:12px;padding:14px;margin-bottom:12px;text-align:center">
+                <svg width="28" height="28" style="color:var(--teal);display:block;margin:0 auto 8px"><use href="#i-halal"/></svg>
+                <div style="font-size:.72rem;color:var(--teal);font-weight:700;margin-bottom:3px">CONFIRMED &amp; VALID</div>
+                <div style="font-size:.62rem;color:var(--text-light)">Dhul Hijjah 10, 1446</div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:8px">
+                <div style="display:flex;align-items:center;gap:8px"><svg width="14" height="14" style="color:#2E9E5A"><use href="#i-check"/></svg><span style="font-size:.68rem;color:#2E9E5A;font-weight:500">Payment Received</span></div>
+                <div style="display:flex;align-items:center;gap:8px"><svg width="14" height="14" style="color:#2E9E5A"><use href="#i-check"/></svg><span style="font-size:.68rem;color:#2E9E5A;font-weight:500">Animal Allocated</span></div>
+                <div style="display:flex;align-items:center;gap:8px"><svg width="14" height="14" style="color:#2E9E5A"><use href="#i-check"/></svg><span style="font-size:.68rem;color:#2E9E5A;font-weight:500">Slaughtered &amp; Verified</span></div>
+                <div style="display:flex;align-items:center;gap:8px"><svg width="14" height="14" style="color:var(--gold-light)"><use href="#i-clock"/></svg><span style="font-size:.68rem;color:var(--gold-light);font-weight:600">Distribution: In Progress</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="vchips">
+          <div class="vc"><div class="vc-v">98%</div><div class="vc-l">Completion Rate</div></div>
+          <div class="vc"><div class="vc-v">24h</div><div class="vc-l">Avg. Confirm</div></div>
+          <div class="vc"><div class="vc-v">100%</div><div class="vc-l">Halal Certified</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR SLAUGHTERHOUSES -->
+<section id="slaughterhouse">
+  <div class="agrid rev">
+    <div class="fade-in">
+      <div class="vp">
+        <div class="vi">
+          <div style="max-width:240px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+            <div style="background:var(--white);border:1px solid rgba(14,122,110,.18);border-radius:14px;padding:18px;box-shadow:0 4px 16px var(--shadow-teal)">
+              <div style="display:flex;align-items:center;gap:7px;margin-bottom:14px"><svg width="14" height="14" style="color:var(--teal)"><use href="#i-dashboard"/></svg><span style="font-size:.6rem;color:var(--teal);font-weight:700;letter-spacing:.1em">OPERATIONS DASHBOARD</span></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:9px;align-items:center"><span style="font-size:.7rem;color:var(--text-light)">Today's Bookings</span><span style="font-size:.85rem;color:var(--teal);font-weight:700">42</span></div>
+              <div style="display:flex;justify-content:space-between;margin-bottom:9px;align-items:center"><span style="font-size:.7rem;color:var(--text-light)">Completed</span><span style="font-size:.7rem;color:#2E9E5A;font-weight:700;display:flex;align-items:center;gap:4px"><svg width="12" height="12"><use href="#i-check"/></svg>38</span></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:.7rem;color:var(--text-light)">Revenue</span><span style="font-size:.85rem;color:var(--gold-light);font-weight:700">$3,420</span></div>
+            </div>
+            <div style="background:var(--white);border:1px solid rgba(14,122,110,.2);border-radius:14px;padding:16px;display:flex;align-items:center;gap:10px;box-shadow:0 4px 14px var(--shadow-teal)">
+              <svg width="22" height="22" style="color:var(--teal)"><use href="#i-shield"/></svg>
+              <div><div style="font-size:.68rem;color:var(--teal);font-weight:700">Compliance Status</div><div style="font-size:.6rem;color:#2E9E5A;margin-top:2px;display:flex;align-items:center;gap:4px"><svg width="10" height="10"><use href="#i-check"/></svg>Sharia Compliant</div></div>
+            </div>
+            <div style="background:var(--white);border:1px solid rgba(184,134,11,.18);border-radius:14px;padding:14px;box-shadow:0 3px 12px var(--shadow-gold)">
+              <div style="font-size:.6rem;color:var(--gold);font-weight:700;letter-spacing:.08em;margin-bottom:8px">AUTO-GENERATED REPORT</div>
+              <div style="display:flex;align-items:center;gap:7px;color:var(--text-light)"><svg width="13" height="13" style="color:var(--gold-light)"><use href="#i-doc"/></svg><span style="font-size:.68rem">Batch_Eid_2025.pdf</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="vchips">
+          <div class="vc"><div class="vc-v">3×</div><div class="vc-l">More Bookings</div></div>
+          <div class="vc"><div class="vc-v">Auto</div><div class="vc-l">Docs Generated</div></div>
+          <div class="vc"><div class="vc-v">Global</div><div class="vc-l">Reach</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div class="sl"><svg width="14" height="14"><use href="#i-slaughter"/></svg>Slaughterhouses &amp; Processors</div>
+      <h2 class="st">Increase Volume &amp; <em>Simplify Documentation</em></h2>
+      <div class="sdiv"></div>
+      <p class="ss">If you operate a halal certified slaughterhouse, our platform connects you directly with Muslims worldwide. Manage bookings, payments, documentation, and reporting in one place.</p>
+      <ul class="blist">
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-finance"/></svg></div>Receive pre-paid qurbani bookings from local and international customers.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-clock"/></svg></div>Digital tools to record slaughter time, method, and batch details.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-audit"/></svg></div>Automated reports for regulators, auditors, and Sharia boards.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-charity"/></svg></div>Option to partner with registered charities for meat distribution.</li>
+      </ul>
+      <a href="#early-access" class="btn-p"><svg width="16" height="16"><use href="#i-plus"/></svg>Apply as a Partner Slaughterhouse</a>
+      <p style="margin-top:14px;font-size:.78rem;color:var(--text-light);font-style:italic">Limited early partner spots with priority placement and co-marketing opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOR CHARITIES -->
+<section id="charity">
+  <div class="agrid">
+    <div class="fade-up">
+      <div class="sl"><svg width="14" height="14"><use href="#i-charity"/></svg>Charities &amp; NGOs</div>
+      <h2 class="st">Transparent Distribution <em>for Donors &amp; Regulators</em></h2>
+      <div class="sdiv"></div>
+      <p class="ss">For charities and NGOs, qurbani is both an opportunity and a responsibility. Our platform helps you receive and distribute qurbani meat in a way that is transparent, auditable, and aligned with Sharia requirements.</p>
+      <ul class="blist">
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-individual"/></svg></div>Connect with donors who wish to direct their qurbani to your projects.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-map"/></svg></div>Track inbound animals or meat from partner slaughterhouses.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-audit"/></svg></div>Generate clear reports for boards, regulators, and institutional donors.</li>
+        <li><div class="bli"><svg width="14" height="14"><use href="#i-bell"/></svg></div>Share impact updates and confirmations back to donors automatically.</li>
+      </ul>
+      <a href="#early-access" class="btn-p"><svg width="16" height="16"><use href="#i-plus"/></svg>Register Your Charity for Early Access</a>
+    </div>
+    <div class="fade-in">
+      <div class="vp">
+        <div class="vi">
+          <div style="max-width:240px;margin:0 auto;display:flex;flex-direction:column;gap:12px">
+            <div style="background:var(--white);border:1px solid rgba(14,122,110,.18);border-radius:14px;padding:18px;box-shadow:0 4px 16px var(--shadow-teal)">
+              <div style="display:flex;align-items:center;gap:6px;margin-bottom:14px"><svg width="14" height="14" style="color:var(--teal)"><use href="#i-map"/></svg><span style="font-size:.6rem;color:var(--teal);font-weight:700;letter-spacing:.08em">DISTRIBUTION MAP</span></div>
+              <div style="background:rgba(14,122,110,.06);border:1px solid rgba(14,122,110,.15);border-radius:10px;padding:18px;text-align:center;margin-bottom:12px">
+                <svg width="28" height="28" style="color:var(--teal);display:block;margin:0 auto 6px"><use href="#i-globe"/></svg>
+                <div style="font-size:.7rem;color:var(--teal);font-weight:600">12 Regions Covered</div>
+                <div style="font-size:.62rem;color:var(--text-light);margin-top:2px">Live tracking active</div>
+              </div>
+              <div style="font-size:.65rem;color:var(--text-light);margin-bottom:5px">Families Reached This Season</div>
+              <div style="font-size:1.5rem;font-weight:700;color:var(--teal);font-family:'Playfair Display',serif;display:flex;align-items:center;gap:8px">8,420<svg width="18" height="18" style="color:var(--teal)"><use href="#i-individual"/></svg></div>
+            </div>
+            <div style="background:var(--white);border:1px solid rgba(184,134,11,.18);border-radius:12px;padding:14px;display:flex;align-items:center;gap:10px;box-shadow:0 3px 12px var(--shadow-gold)">
+              <svg width="20" height="20" style="color:var(--gold-light)"><use href="#i-audit"/></svg>
+              <div><div style="font-size:.68rem;color:var(--gold-light);font-weight:700">Audit Report Ready</div><div style="font-size:.6rem;color:var(--text-light);margin-top:2px">Full chain of custody logged</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="vchips">
+          <div class="vc"><div class="vc-v">Full</div><div class="vc-l">Audit Trail</div></div>
+          <div class="vc"><div class="vc-v">Auto</div><div class="vc-l">Donor Updates</div></div>
+          <div class="vc"><div class="vc-v">Live</div><div class="vc-l">Impact Tracking</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE -->
+<section id="compliance">
+  <div class="ctrc">
+    <div class="sl fade-up"><svg width="14" height="14"><use href="#i-shield"/></svg>Trust &amp; Governance</div>
+    <h2 class="st fade-up">Built on <em>Sharia Principles</em> &amp; Regulatory Best Practice</h2>
+    <p class="ss fade-up" style="margin:0 auto">Every aspect of our platform is designed in collaboration with qualified scholars, halal authorities, and compliance experts.</p>
+    <div class="comp-grid">
+      <div class="cc scale-in"><div class="cc-ico"><svg width="24" height="24"><use href="#i-crescent"/></svg></div><div><h3>Sharia Advisory Board</h3><p>Guided by qualified Sharia scholars and halal certification bodies. Our standards are reviewed and continuously updated to reflect authoritative Islamic jurisprudence.</p></div></div>
+      <div class="cc scale-in"><div class="cc-ico"><svg width="24" height="24"><use href="#i-scales"/></svg></div><div><h3>Eliminating Gharar</h3><p>Designed to reduce ambiguity (gharar) and ensure proper qurbani timings and methods — giving individuals, families, and scholars full confidence in every transaction.</p></div></div>
+      <div class="cc scale-in"><div class="cc-ico"><svg width="24" height="24"><use href="#i-doc"/></svg></div><div><h3>Regulatory Documentation</h3><p>Our regtech layer standardizes documentation for regulators, auditors, and compliance teams — making reporting effortless and audit-ready at all times.</p></div></div>
+      <div class="cc scale-in"><div class="cc-ico"><svg width="24" height="24"><use href="#i-finance"/></svg></div><div><h3>Islamic Finance Principles</h3><p>Data and payment workflows are structured to respect Islamic finance principles — ethical, transparent, and free from riba or prohibited financial practices.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="ctrc">
+    <div class="sl fade-up"><svg width="14" height="14"><use href="#i-doc"/></svg>Common Questions</div>
+    <h2 class="st fade-up">Frequently Asked <em>Questions</em></h2>
+    <div class="faq-list">
+      <div class="fi fade-up">
+        <button class="fq" onclick="tFaq(this)"><span class="fq-txt"><svg class="fq-ico" width="16" height="16"><use href="#i-clock"/></svg>When will the platform be live?</span><span class="farr"><svg width="14" height="14"><use href="#i-arrow"/></svg></span></button>
+        <div class="fa">We are currently building with a small group of early partners. Public access is planned before the next qurbani season, and early registrants will be invited first. Join the early access list above to secure your place.</div>
+      </div>
+      <div class="fi fade-up">
+        <button class="fq" onclick="tFaq(this)"><span class="fq-txt"><svg class="fq-ico" width="16" height="16"><use href="#i-globe"/></svg>Which countries will you cover initially?</span><span class="farr"><svg width="14" height="14"><use href="#i-arrow"/></svg></span></button>
+        <div class="fa">In our first phase, we plan to focus on a limited number of key markets for slaughterhouses and charities, then expand based on partner demand and regulatory approvals. Priority access will be given to registered beta partners.</div>
+      </div>
+      <div class="fi fade-up">
+        <button class="fq" onclick="tFaq(this)"><span class="fq-txt"><svg class="fq-ico" width="16" height="16"><use href="#i-crescent"/></svg>How do you ensure Sharia compliance?</span><span class="farr"><svg width="14" height="14"><use href="#i-arrow"/></svg></span></button>
+        <div class="fa">We work with qualified scholars, recognized halal authorities, and vetted operating partners. Full details of our Sharia advisory board and standards will be shared before launch. All slaughterhouses are independently certified before listing.</div>
+      </div>
+      <div class="fi fade-up">
+        <button class="fq" onclick="tFaq(this)"><span class="fq-txt"><svg class="fq-ico" width="16" height="16"><use href="#i-lock"/></svg>Is my payment data secure?</span><span class="farr"><svg width="14" height="14"><use href="#i-arrow"/></svg></span></button>
+        <div class="fa">Yes. All payments are processed through encrypted, PCI-DSS compliant channels. We adhere to Islamic finance principles and never store sensitive financial data on our own servers. Your funds are protected at every step.</div>
+      </div>
+      <div class="fi fade-up">
+        <button class="fq" onclick="tFaq(this)"><span class="fq-txt"><svg class="fq-ico" width="16" height="16"><use href="#i-map"/></svg>Can charities outside my country receive my qurbani?</span><span class="farr"><svg width="14" height="14"><use href="#i-arrow"/></svg></span></button>
+        <div class="fa">Yes. A core feature is enabling cross-border qurbani where local regulatory and Sharia conditions permit. You will be able to browse and select vetted international charities and slaughterhouses from your dashboard before confirming.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section id="early-access">
+  <div class="ctrc">
+    <div class="sl fade-up"><svg width="14" height="14"><use href="#i-halal"/></svg>Limited Spots Available</div>
+    <h2 class="st fade-up">Join the <em>Early Access</em> List</h2>
+    <p class="ss fade-up" style="margin:0 auto">We are inviting a limited number of individuals, slaughterhouses, and charities to shape the first release of our qurbani platform.</p>
+    <div class="fw fade-up">
+      <div id="form-container">
+        <div class="fr2">
+          <div class="fr"><label><svg width="11" height="11"><use href="#i-register"/></svg>Full Name</label><input type="text" id="fname" placeholder="Ahmad Al-Rashid"/></div>
+          <div class="fr"><label><svg width="11" height="11"><use href="#i-lock"/></svg>Email Address</label><input type="email" id="email" placeholder="you@example.com"/></div>
+        </div>
+        <div class="fr"><label><svg width="11" height="11"><use href="#i-map"/></svg>Country / City</label><input type="text" id="country" placeholder="e.g. Karachi, Pakistan"/></div>
+        <div class="fr">
+          <label><svg width="11" height="11"><use href="#i-individual"/></svg>I am a:</label>
+          <select id="role" onchange="hRole(this.value)">
+            <option value="">— Please Select —</option>
+            <option value="individual">Individual Muslim</option>
+            <option value="slaughterhouse">Slaughterhouse / Processor</option>
+            <option value="charity">Charity or NGO</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="cond" id="org-fields">
+          <div class="fr2">
+            <div class="fr"><label><svg width="11" height="11"><use href="#i-halal"/></svg>Name of Organization</label><input type="text" id="org-name" placeholder="Organisation name"/></div>
+            <div class="fr"><label><svg width="11" height="11"><use href="#i-dashboard"/></svg>Approx. Qurbani Volume / Year</label><input type="text" id="volume" placeholder="e.g. 500 animals / year"/></div>
+          </div>
+        </div>
+        <div class="fr"><label><svg width="11" height="11"><use href="#i-doc"/></svg>How would you like to use this platform?</label><textarea id="use-case" placeholder="Tell us a bit about your needs and expectations…"></textarea></div>
+        <button class="fsub" onclick="submitF()"><svg width="18" height="18"><use href="#i-shield"/></svg>Request Early Access</button>
+        <div class="fnote"><svg width="12" height="12"><use href="#i-lock"/></svg>We will only use your information to contact you about this platform and will never sell your data.</div>
+      </div>
+      <div class="succ" id="success-msg">
+        <div class="succ-ico"><svg width="36" height="36"><use href="#i-check"/></svg></div>
+        <h3>You're on the list!</h3>
+        <p>JazakAllahu Khairan. We'll be in touch with your early access invitation before the next qurbani season.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="flogo"><svg width="22" height="22"><use href="#i-crescent"/></svg>QurbaniSecure</div>
+  <p style="color:var(--text-light);font-size:.84rem;margin-bottom:4px">Connecting Muslims, Slaughterhouses &amp; Charities for Transparent, Verified Qurbani.</p>
+  <div class="flinks">
+    <a href="#individual">For Individuals</a><a href="#slaughterhouse">For Slaughterhouses</a>
+    <a href="#charity">For Charities</a><a href="#compliance">Compliance</a>
+    <a href="#faq">FAQs</a><a href="#early-access">Early Access</a>
+  </div>
+  <p style="font-size:.7rem;color:rgba(14,122,110,.35);margin-top:6px">© 2025 QurbaniSecure. All rights reserved. Built with respect for Islamic principles.</p>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(e => {
+  e.forEach(x => { if(x.isIntersecting) x.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-up,.fade-in,.scale-in').forEach(el => {
+  const sib = [...el.parentElement.querySelectorAll('.fade-up,.fade-in,.scale-in')];
+  el.style.transitionDelay = (sib.indexOf(el) * 0.11) + 's';
+  obs.observe(el);
+});
+function tFaq(btn) {
+  const item = btn.parentElement, open = item.classList.contains('open');
+  document.querySelectorAll('.fi.open').forEach(i => i.classList.remove('open'));
+  if(!open) item.classList.add('open');
+}
+function hRole(v) {
+  document.getElementById('org-fields').classList.toggle('show', v==='slaughterhouse'||v==='charity');
+}
+function submitF() {
+  const n=document.getElementById('fname').value.trim(),
+        e=document.getElementById('email').value.trim(),
+        r=document.getElementById('role').value;
+  if(!n||!e||!r){ alert('Please fill in your name, email, and role.'); return; }
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e)){ alert('Please enter a valid email address.'); return; }
+  document.getElementById('form-container').style.display='none';
+  document.getElementById('success-msg').classList.add('show');
+}
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').style.boxShadow =
+    window.scrollY > 40 ? '0 4px 28px rgba(14,122,110,.1)' : '0 2px 24px rgba(184,134,11,.07)';
+});
+</script>
+</body>
+</html>
